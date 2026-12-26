@@ -1,12 +1,6 @@
 # LabGuardian AI — Frontend
 
-<p align="center">
-&#x20; \<img src="public/logo.png" alt="LabGuardian AI" width="220" />
-</p>
 
-<p align="center">   Plataforma web de LabGuardian AI para la visualización y gestión de información mediante una interfaz moderna, conectada a una API desarrollada con FastAPI. \</p>
-
-<p align="center">   \<img src="[https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" alt="React 19" />   \<img src="[https://img.shields.io/badge/TypeScript-6-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-6-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" alt="TypeScript 6" />   \<img src="[https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)" alt="Vite 8" />   \<img src="[https://img.shields.io/badge/License-MIT-green?style=for-the-badge](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)" alt="MIT License" /> \</p>
 
 ---
 
